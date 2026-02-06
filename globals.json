@@ -1,0 +1,15 @@
+{
+    "patch": "v39.40",
+    "bases": {
+        "UWorld": "0x177E8AA8",
+        "GNames": "0x176A3300",
+        "StaticFindObject": "0x7AABFD",
+        "StaticLoadObject": "0xB7BEAB",
+        "BoneMatrix": "0x504A62",
+        "DrawTransition": "0x54DFCC",
+        "GObjects": "0x17780278",
+        "GObjectCount": "0x17780268",
+        "GEngine": "0x177EA398"
+    },
+    "offsets": {}
+}
